@@ -1,0 +1,15 @@
+
+services:
+  world_capitals_quiz:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "3000:3000"
+    env_file:
+      - .env
+   
+    restart: always
+    container_name: tracker
+       # Using bridge driver for local development
+  
